@@ -12,6 +12,9 @@ import ParkingLot.ParkingLot;
 
 public class Main {
     public static void main(String[] args) {
+
+        // Seeder has been used to Feed Test Data to maintain Clean Main Method
+        // We can use Builders in Builder package to construct objects as well
         ParkingLot lot = new ParkingLot();
 
         ParkingSpot[] spots = AddTestData.seedSpots();
